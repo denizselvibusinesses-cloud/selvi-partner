@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selvi & Partner · Dashboard</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:#F4F6F9;color:#051C2C;}
+  .sp-hero{background:#051C2C;color:#fff;padding:32px 36px;border-radius:0;}
+  .sp-hero-label{font-size:11px;letter-spacing:0.14em;color:#85B7EB;margin-bottom:10px;text-transform:uppercase;}
+  .sp-hero h1{font-size:28px;font-weight:400;margin-bottom:8px;line-height:1.25;}
+  .sp-hero h1 span{color:rgba(255,255,255,0.4);}
+  .sp-hero p{font-size:14px;color:rgba(255,255,255,0.6);line-height:1.7;max-width:560px;}
+  .sp-hero-kpis{margin-top:24px;display:flex;gap:32px;padding-top:20px;border-top:0.5px solid rgba(255,255,255,0.12);}
+  .sp-hero-kpis div{text-align:left;}
+  .sp-hero-kpis strong{display:block;font-size:24px;font-weight:400;color:#fff;}
+  .sp-hero-kpis span{font-size:11px;color:rgba(255,255,255,0.45);text-transform:uppercase;letter-spacing:0.08em;}
+  .sp-body{padding:28px 36px;max-width:1200px;}
+  .sp-row{display:grid;gap:20px;margin-bottom:24px;}
+  .sp-row.cols-4{grid-template-columns:repeat(4,1fr);}
+  .sp-row.cols-2{grid-template-columns:1fr 1fr;}
+  .sp-row.cols-3{grid-template-columns:2fr 1fr;}
+  .sp-card{background:#fff;border:0.5px solid #D8DEE8;border-radius:6px;padding:20px;}
+  .sp-metric{background:#fff;border:0.5px solid #D8DEE8;border-radius:6px;padding:16px 20px;}
+  .sp-metric-label{font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:#6B7A8D;margin-bottom:6px;}
+  .sp-metric-val{font-size:26px;font-weight:400;color:#051C2C;}
+  .sp-metric-sub{font-size:12px;color:#8A97A8;margin-top:4px;}
+  .sp-section-label{font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:#8A97A8;margin-bottom:14px;padding-bottom:8px;border-bottom:0.5px solid #E4E8EF;}
+  .sp-quicklink{display:flex;align-items:center;gap:12px;padding:12px 14px;border:0.5px solid #E4E8EF;border-radius:6px;margin-bottom:10px;cursor:pointer;text-decoration:none;color:inherit;}
+  .sp-quicklink:hover{background:#F0F4FA;border-color:#B5D4F4;}
+  .sp-ql-icon{width:36px;height:36px;background:#E6F1FB;border-radius:5px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .sp-ql-icon svg{width:18px;height:18px;stroke:#1A6BAD;fill:none;stroke-width:1.5;}
+  .sp-ql-title{font-size:13px;font-weight:500;color:#051C2C;}
+  .sp-ql-sub{font-size:11px;color:#8A97A8;}
+  .sp-news-item{padding:12px 0;border-bottom:0.5px solid #EEF1F6;}
+  .sp-news-item:last-child{border-bottom:none;}
+  .sp-news-date{font-size:11px;color:#8A97A8;margin-bottom:3px;}
+  .sp-news-title{font-size:13px;font-weight:500;color:#051C2C;margin-bottom:2px;}
+  .sp-news-body{font-size:12px;color:#6B7A8D;line-height:1.5;}
+  .sp-badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:3px;font-weight:500;}
+  .sp-badge.blue{background:#E6F1FB;color:#0C447C;}
+  .sp-badge.green{background:#EAF3DE;color:#27500A;}
+  .sp-badge.amber{background:#FAEEDA;color:#633806;}
+</style>
+</head>
+<body>
+
+<div class="sp-hero">
+  <div class="sp-hero-label">Selvi &amp; Partner · Intranet · Dashboard</div>
+  <h1>Guten Morgen. <span>Good morning.</span></h1>
+  <p>Alle relevanten Informationen, Mandate und Tools für das Team auf einen Blick.<br>
+  All relevant information, engagements and tools at a glance.</p>
+  <div class="sp-hero-kpis">
+    <div><strong>4</strong><span>Aktive Mandate</span></div>
+    <div><strong>3</strong><span>Partner</span></div>
+    <div><strong>€148k</strong><span>Pipeline-Wert</span></div>
+    <div><strong>312</strong><span>Calls diesen Monat</span></div>
+  </div>
+</div>
+
+<div class="sp-body">
+
+  <div class="sp-row cols-4">
+    <div class="sp-metric">
+      <div class="sp-metric-label">Pipeline-Wert</div>
+      <div class="sp-metric-val">€148k</div>
+      <div class="sp-metric-sub">+12% ggü. Vormonat</div>
+    </div>
+    <div class="sp-metric">
+      <div class="sp-metric-label">Aktive Projekte</div>
+      <div class="sp-metric-val">4</div>
+      <div class="sp-metric-sub">1 neu diese Woche</div>
+    </div>
+    <div class="sp-metric">
+      <div class="sp-metric-label">Cold Calls (Monat)</div>
+      <div class="sp-metric-val">312</div>
+      <div class="sp-metric-sub">Birhat Burc · 78% Quote</div>
+    </div>
+    <div class="sp-metric">
+      <div class="sp-metric-label">Academy Fortschritt</div>
+      <div class="sp-metric-val">9 / 13</div>
+      <div class="sp-metric-sub">Module abgeschlossen</div>
+    </div>
+  </div>
+
+  <div class="sp-row cols-2">
+    <div class="sp-card">
+      <div class="sp-section-label">Schnellzugriff · Quick access</div>
+      <a href="#" class="sp-quicklink">
+        <div class="sp-ql-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div>
+        <div><div class="sp-ql-title">Proposal-Vorlagen</div><div class="sp-ql-sub">McKinsey-Style · 6 Templates</div></div>
+      </a>
+      <a href="#" class="sp-quicklink">
+        <div class="sp-ql-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+        <div><div class="sp-ql-title">HubSpot CRM</div><div class="sp-ql-sub">Sales-Pipeline &amp; Kontakte</div></div>
+      </a>
+      <a href="#" class="sp-quicklink">
+        <div class="sp-ql-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+        <div><div class="sp-ql-title">Termine &amp; Calls</div><div class="sp-ql-sub">Calendly · Aircall</div></div>
+      </a>
+      <a href="#" class="sp-quicklink">
+        <div class="sp-ql-icon"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+        <div><div class="sp-ql-title">Knowledge Cloud</div><div class="sp-ql-sub">Frameworks · Dokumente</div></div>
+      </a>
+      <a href="#" class="sp-quicklink">
+        <div class="sp-ql-icon"><svg viewBox="0 0 24 24"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/></svg></div>
+        <div><div class="sp-ql-title">Apollo.io</div><div class="sp-ql-sub">Lead-Recherche &amp; ICP</div></div>
+      </a>
+    </div>
+
+    <div class="sp-card">
+      <div class="sp-section-label">Neuigkeiten · News</div>
+      <div class="sp-news-item">
+        <div class="sp-news-date">11. Juni 2026</div>
+        <div class="sp-news-title">Erstgespräch: Reinigungsunternehmen Dortmund</div>
+        <div class="sp-news-body">Analysebogen versendet · Call Sonntag 12:00 Uhr · Dimitrios &amp; Serwan</div>
+      </div>
+      <div class="sp-news-item">
+        <div class="sp-news-date">09. Juni 2026</div>
+        <div class="sp-news-title">Proposal BAT Business Services finalisiert</div>
+        <div class="sp-news-body">19-seitiges McKinsey-Dokument übermittelt · Tiger Facility Services, Berlin</div>
+      </div>
+      <div class="sp-news-item">
+        <div class="sp-news-date">07. Juni 2026</div>
+        <div class="sp-news-title">Academy Modul 9 abgeschlossen</div>
+        <div class="sp-news-body">Lean &amp; Operational Excellence · Zertifikat ausgestellt</div>
+      </div>
+      <div class="sp-news-item">
+        <div class="sp-news-date">04. Juni 2026</div>
+        <div class="sp-news-title">Neuer Partner: Murat Oynak — Operations</div>
+        <div class="sp-news-body">Facility Management Expertise · DACH-Region</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
